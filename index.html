@@ -4,137 +4,146 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MYISTORES LLC | Specialty E-Commerce Since 2014</title>
-  <meta name="description" content="MYISTORES LLC is the parent company of MicroChamber Paper, ComicEquip, Collectible Supply, and Mushy Pillows. Learn about our brands or identify a MYISTORES credit card charge." />
+  <meta name="description" content="MYISTORES LLC is the parent company of MicroChamber Paper, ComicEquip, Collectible Supply, and Mushy Pillows. Learn about our brands or identify a credit card charge." />
   <meta name="theme-color" content="#10213f" />
-  <meta property="og:title" content="MYISTORES LLC" />
-  <meta property="og:description" content="Specialty e-commerce brands serving collectors, conservators, hobbyists, and home comfort customers." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://myistores.com/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="MYISTORES LLC home">
-      <span class="brand-mark">M</span>
-      <span><strong>MYISTORES</strong> LLC</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#brands">Brands</a>
-      <a href="#charge">Credit Card Charge</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="MYISTORES LLC home">
+        <span class="brand-mark">M</span>
+        <span class="brand-text"><strong>MYISTORES</strong> LLC</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#brands">Brands</a>
+        <a href="#charge">Credit Card Charge</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy">
-        <p class="eyebrow">Specialty E-Commerce Since 2014</p>
-        <h1>One company. Four focused online stores.</h1>
-        <p class="lead">MYISTORES LLC is an independently owned online retailer based in Kinston, North Carolina. We operate specialty brands serving collectors, conservators, hobbyists, archival preservation buyers, and home comfort customers throughout the United States.</p>
-        <div class="actions">
-          <a class="button primary" href="#brands">View Our Brands</a>
-          <a class="button secondary" href="#charge">Identify a Charge</a>
+  <main id="main">
+    <section id="top" class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Specialty E-Commerce Since 2014</p>
+          <h1>One company behind focused online stores.</h1>
+          <p class="lead">MYISTORES LLC is an independently owned online retailer based in Kinston, North Carolina. We operate specialty brands serving collectors, conservators, hobbyists, archival preservation buyers, and home comfort customers throughout the United States.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#brands">View Our Brands</a>
+            <a class="button secondary" href="#charge">Identify a Charge</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="MYISTORES brand family">
+          <div class="hub-card center">MYISTORES<br><span>LLC</span></div>
+          <div class="brand-chip b1">MicroChamber Paper</div>
+          <div class="brand-chip b2">ComicEquip</div>
+          <div class="brand-chip b3">Collectible Supply</div>
+          <div class="brand-chip b4">Mushy Pillows</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="charge" class="charge-section">
+      <div class="container">
+        <div class="charge-card">
+          <div>
+            <p class="eyebrow">Questions about a credit card charge?</p>
+            <h2>Seeing MYISTORES on your statement?</h2>
+          </div>
+          <p>If your credit card statement shows <strong>MYISTORES</strong>, <strong>MYISTORES.COM</strong>, or <strong>PAYPAL *MYISTORES</strong>, your purchase was likely made from one of our specialty online stores listed below.</p>
+          <div class="statement-map" aria-label="Brand relationship map">
+            <span>MYISTORES.COM</span>
+            <span>→</span>
+            <span>MicroChamber Paper</span>
+            <span>ComicEquip</span>
+            <span>Collectible Supply</span>
+            <span>Mushy Pillows</span>
+          </div>
+          <p class="small-note">Need help identifying an order? Contact us and include your order number, name, or the date and amount of the charge.</p>
         </div>
       </div>
-      <div class="hero-card" aria-label="MYISTORES brand family graphic">
-        <div class="orbit center">MYISTORES<br><span>LLC</span></div>
-        <div class="mini-card mc">MicroChamber<br>Paper</div>
-        <div class="mini-card ce">ComicEquip</div>
-        <div class="mini-card cs">Collectible<br>Supply</div>
-        <div class="mini-card mp">Mushy<br>Pillows</div>
+    </section>
+
+    <section id="brands" class="section-pad brands-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our Brands</p>
+          <h2>Specialty stores with focused product expertise.</h2>
+          <p>Each MYISTORES brand serves a specific customer need with practical products and direct support.</p>
+        </div>
+
+        <div class="brand-grid">
+          <article class="store-card micro">
+            <div class="store-logo">MC</div>
+            <h3>MicroChamber Paper</h3>
+            <p>Archival interleaving paper and preservation supplies for collectors, conservators, museums, libraries, and family archives.</p>
+            <a href="https://microchamberpaper.com" target="_blank" rel="noopener">Visit MicroChamber Paper</a>
+          </article>
+          <article class="store-card comic">
+            <div class="store-logo">CE</div>
+            <h3>ComicEquip</h3>
+            <p>Comic book bags, boards, boxes, archival supplies, and storage products for collectors and dealers.</p>
+            <a href="https://comicequip.com" target="_blank" rel="noopener">Visit ComicEquip</a>
+          </article>
+          <article class="store-card collectible">
+            <div class="store-logo">CS</div>
+            <h3>Collectible Supply</h3>
+            <p>Storage and protection supplies for trading cards, comics, collectibles, and hobby collections.</p>
+            <a href="https://collectiblesupply.com" target="_blank" rel="noopener">Visit Collectible Supply</a>
+          </article>
+          <article class="store-card mushy">
+            <div class="store-logo">MP</div>
+            <h3>Mushy Pillows</h3>
+            <p>Microbead comfort pillows for everyday support, relaxation, travel, and sleep comfort.</p>
+            <a href="https://mushypillows.com" target="_blank" rel="noopener">Visit Mushy Pillows</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="charge" class="section charge-panel">
-      <div>
-        <p class="eyebrow">Questions about a credit card charge?</p>
-        <h2>Seeing MYISTORES on your statement?</h2>
-        <p>If your credit card statement shows <strong>MYISTORES</strong>, <strong>MYISTORES.COM</strong>, or <strong>PAYPAL *MYISTORES</strong>, your purchase was likely made from one of our specialty online stores.</p>
-      </div>
-      <div class="charge-box">
-        <span class="statement">MYISTORES.COM</span>
-        <span class="arrow">→</span>
-        <span>MicroChamber Paper<br>ComicEquip<br>Collectible Supply<br>Mushy Pillows</span>
-      </div>
-    </section>
-
-    <section id="brands" class="section brands-section">
-      <p class="eyebrow">Our Brands</p>
-      <h2>Specialty stores with focused product expertise.</h2>
-      <div class="brand-grid">
-        <article class="brand-card card-mc">
-          <div class="logo-badge">MC</div>
-          <h3>MicroChamber Paper</h3>
-          <p>Archival interleaving paper and preservation supplies for collectors, conservators, museums, libraries, and family archives.</p>
-          <a href="https://microchamberpaper.com/" target="_blank" rel="noopener">Visit MicroChamber Paper</a>
-        </article>
-        <article class="brand-card card-ce">
-          <div class="logo-badge">CE</div>
-          <h3>ComicEquip</h3>
-          <p>Comic book bags, boards, boxes, archival supplies, and storage products for collectors and dealers.</p>
-          <a href="https://comicequip.com/" target="_blank" rel="noopener">Visit ComicEquip</a>
-        </article>
-        <article class="brand-card card-cs">
-          <div class="logo-badge">CS</div>
-          <h3>Collectible Supply</h3>
-          <p>Storage and protection supplies for trading cards, comics, collectibles, and hobby collections.</p>
-          <a href="https://collectiblesupply.com/" target="_blank" rel="noopener">Visit Collectible Supply</a>
-        </article>
-        <article class="brand-card card-mp">
-          <div class="logo-badge">MP</div>
-          <h3>Mushy Pillows</h3>
-          <p>Microbead comfort pillows for everyday support, relaxation, travel, and sleep comfort.</p>
-          <a href="https://mushypillows.com/" target="_blank" rel="noopener">Visit Mushy Pillows</a>
-        </article>
+    <section id="about" class="section-pad about-section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About MYISTORES</p>
+          <h2>Independent, practical, and customer-focused.</h2>
+          <p>MYISTORES LLC operates niche e-commerce brands with a focus on useful specialty products, clear customer service, and careful order fulfillment. Our stores support customers ranging from comic collectors and trading card hobbyists to archival preservation buyers and home comfort shoppers.</p>
+          <p>We are headquartered in Kinston, North Carolina.</p>
+        </div>
+        <div class="principles">
+          <div><span>01</span><strong>Specialty Product Focus</strong><p>Each store serves a specific customer need with focused product knowledge.</p></div>
+          <div><span>02</span><strong>Direct Customer Support</strong><p>Questions about an order, shipment, return, or charge are handled directly.</p></div>
+          <div><span>03</span><strong>Practical Fulfillment</strong><p>We work to pack and ship products carefully based on the item and order size.</p></div>
+        </div>
       </div>
     </section>
 
-    <section id="about" class="section split">
-      <div>
-        <p class="eyebrow">About MYISTORES</p>
-        <h2>Independent, practical, and customer-focused.</h2>
-      </div>
-      <div class="body-copy">
-        <p>MYISTORES LLC operates niche e-commerce brands with a focus on useful specialty products, clear customer service, and careful order fulfillment. Our stores support customers ranging from comic collectors and trading card hobbyists to archival preservation buyers and home comfort shoppers.</p>
-        <p>We are headquartered in Kinston, North Carolina.</p>
-      </div>
-    </section>
-
-    <section class="section values">
-      <div class="value-card">
-        <span>01</span>
-        <h3>Specialty Product Focus</h3>
-        <p>Each store serves a specific customer need with focused product knowledge.</p>
-      </div>
-      <div class="value-card">
-        <span>02</span>
-        <h3>Customer Service</h3>
-        <p>Questions about an order, shipment, return, or charge are handled directly.</p>
-      </div>
-      <div class="value-card">
-        <span>03</span>
-        <h3>Practical Fulfillment</h3>
-        <p>We work to pack and ship products carefully based on the item and order size.</p>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-card">
-      <p class="eyebrow">Need Help?</p>
-      <h2>Contact MYISTORES LLC</h2>
-      <p>For questions about an order, shipment, return, or credit card charge, please contact us and include your order number if available.</p>
-      <div class="contact-grid">
-        <a href="tel:18009565724"><strong>Phone</strong><span>800-956-5724</span></a>
-        <a href="mailto:cs@myistores.com"><strong>Email</strong><span>cs@myistores.com</span></a>
-        <div><strong>Location</strong><span>Kinston, North Carolina</span></div>
+    <section id="contact" class="section-pad contact-section">
+      <div class="container contact-card">
+        <div>
+          <p class="eyebrow">Need Help?</p>
+          <h2>Contact MYISTORES LLC</h2>
+          <p>For questions about an order, shipment, return, or credit card charge, please contact us and include your order number if available.</p>
+        </div>
+        <div class="contact-list">
+          <p><span>Phone</span><a href="tel:18009565724">800-956-5724</a></p>
+          <p><span>Email</span><a href="mailto:cs@myistores.com">cs@myistores.com</a></p>
+          <p><span>Location</span>Kinston, North Carolina</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 MYISTORES LLC. All rights reserved.</p>
-    <p><a href="https://microchamberpaper.com/">MicroChamber Paper</a> · <a href="https://comicequip.com/">ComicEquip</a> · <a href="https://collectiblesupply.com/">Collectible Supply</a> · <a href="https://mushypillows.com/">Mushy Pillows</a></p>
+    <div class="container footer-grid">
+      <p>© 2026 MYISTORES LLC. All rights reserved.</p>
+      <p><a href="https://microchamberpaper.com">MicroChamber Paper</a> · <a href="https://comicequip.com">ComicEquip</a> · <a href="https://collectiblesupply.com">Collectible Supply</a> · <a href="https://mushypillows.com">Mushy Pillows</a></p>
+    </div>
   </footer>
 </body>
 </html>
